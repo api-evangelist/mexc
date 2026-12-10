@@ -95,7 +95,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Mexc Agentic Access](https://apis.io/agentic-access/mexc/mexc-agentic-access/)
+- [MEXC Agentic Access](https://apis.io/agentic-access/mexc/mexc-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -108,9 +108,9 @@ The data models the API reads and writes.
 
 Example requests and responses.
 
-- [Mexc Futures Place Order Example](https://apis.io/examples/mexc/mexc-futures-place-order-example/)
-- [Mexc Get Ticker Example](https://apis.io/examples/mexc/mexc-get-ticker-example/)
-- [Mexc Place Order Example](https://apis.io/examples/mexc/mexc-place-order-example/)
+- [MEXC Futures Place Order Example](https://apis.io/examples/mexc/mexc-futures-place-order-example/)
+- [MEXC Get Ticker Example](https://apis.io/examples/mexc/mexc-get-ticker-example/)
+- [MEXC Place Order Example](https://apis.io/examples/mexc/mexc-place-order-example/)
 
 #### Collections (9)
 
@@ -126,36 +126,51 @@ Postman and Open Collection request collections.
 - [MEXC Futures REST API v1 Accounts and Transactions Spot Account/Trade API](https://apis.io/collections/mexc/open-mexc-spot-account-trade-api/)
 - [MEXC Futures REST API v1 Accounts and Transactions Wallet API](https://apis.io/collections/mexc/open-mexc-wallet-api/)
 
-#### Governance rules (1)
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [MEXC Accounts And Transactions Api Phrasing Overlay](https://apis.io/overlays/mexc/mexc-accounts-and-transactions-api-phrasing-overlay/)
+- [MEXC Eft Api Phrasing Overlay](https://apis.io/overlays/mexc/mexc-eft-api-phrasing-overlay/)
+- [MEXC Margin Api Phrasing Overlay](https://apis.io/overlays/mexc/mexc-margin-api-phrasing-overlay/)
+- [MEXC Market Date Endpoints Api Phrasing Overlay](https://apis.io/overlays/mexc/mexc-market-date-endpoints-api-phrasing-overlay/)
+- [MEXC Parent Child Account Api Phrasing Overlay](https://apis.io/overlays/mexc/mexc-parent-child-account-api-phrasing-overlay/)
+- [MEXC Quote Api Phrasing Overlay](https://apis.io/overlays/mexc/mexc-quote-api-phrasing-overlay/)
+- [MEXC Rebate Api Phrasing Overlay](https://apis.io/overlays/mexc/mexc-rebate-api-phrasing-overlay/)
+- [MEXC Spot Account Trade Api Phrasing Overlay](https://apis.io/overlays/mexc/mexc-spot-account-trade-api-phrasing-overlay/)
+- [MEXC Wallet Api Phrasing Overlay](https://apis.io/overlays/mexc/mexc-wallet-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [MEXC — jsonschema rules](https://apis.io/rules/mexc/mexc-jsonschema-spectral-rules/)
+- [MEXC API Rules](https://apis.io/rules/mexc/mexc-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Mexc Authentication](https://apis.io/security/mexc/mexc-authentication/)
-- [Mexc Domain Security](https://apis.io/security/mexc/mexc-domain-security/)
+- [MEXC Authentication](https://apis.io/security/mexc/mexc-authentication/)
+- [MEXC Domain Security](https://apis.io/security/mexc/mexc-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Mexc Plans Pricing](https://apis.io/plans/mexc/mexc-plans-pricing/)
+- [MEXC Plans Pricing](https://apis.io/plans/mexc/mexc-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Mexc Rate Limits](https://apis.io/rate-limits/mexc/mexc-rate-limits/)
+- [MEXC Rate Limits](https://apis.io/rate-limits/mexc/mexc-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Mexc Finops](https://apis.io/finops/mexc/mexc-finops/)
+- [MEXC Finops](https://apis.io/finops/mexc/mexc-finops/)
 
 ## Where to find this API
 
@@ -165,22 +180,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://mexcdevelop.github.io/apidocs/spot_v3_en/)
 - [Getting started](https://www.mexc.com/api-docs/spot-v3/introduction)
 - [Support](https://t.me/MEXC_API)
+- [Blog](https://blog.mexc.com/)
+- [Terms of service](https://www.mexc.com/terms)
+- [Privacy policy](https://www.mexc.com/privacypolicy)
 - [GitHub](https://github.com/mexcdevelop)
 
 ## API Evangelist rating
 
-**Kin Score 33.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 41.6 |
+| Discoverability | 73.2 |
+| Contract quality | 44.6 |
 | Contract governance | 23.5 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 54.8 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 20.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -203,8 +221,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.3** — Securities & Market Data
+**Regulatory alignment 15.7** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mexc/](https://apis.io/providers/mexc/).
 
